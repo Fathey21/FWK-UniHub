@@ -1,0 +1,24 @@
+{
+  "name": "FWK UniHub AI",
+  "short_name": "UniHub",
+  "description": "تطبيق أكاديمي متكامل لتلخيص المحاضرات وتجهيز الأسئلة والتدريبات ومزامنة ابن الهيثم",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0A0F",
+  "theme_color": "#101018",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3135/3135810.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://cdn-icons-png.flaticon.com/192/192/192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

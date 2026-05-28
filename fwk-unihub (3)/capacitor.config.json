@@ -1,0 +1,9 @@
+{
+  "appId": "com.unihub.app",
+  "appName": "FWK UniHub AI",
+  "webDir": "dist",
+  "server": {
+    "url": "https://ais-pre-3wvyoc4imtdx3par3bwm2p-662792929272.europe-west2.run.app",
+    "cleartext": true
+  }
+}
